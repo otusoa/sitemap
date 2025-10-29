@@ -2,7 +2,7 @@
   "name": "@nuxtjs/sitemap",
   "type": "module",
   "version": "7.4.7",
-  "packageManager": "pnpm@10.18.3",
+  "packageManager": "pnpm@10.20.0",
   "description": "Powerfully flexible XML Sitemaps that integrate seamlessly, for Nuxt.",
   "author": {
     "name": "Harlan Wilton",
@@ -67,14 +67,14 @@
     "typecheck": "vue-tsc --noEmit"
   },
   "dependencies": {
-    "@nuxt/devtools-kit": "^2.6.5",
+    "@nuxt/devtools-kit": "^2.7.0",
     "@nuxt/kit": "^4.1.3",
     "chalk": "^5.6.2",
     "defu": "^6.1.4",
     "fast-xml-parser": "^5.3.0",
     "h3-compression": "^0.3.2",
-    "nuxt-site-config": "^3.2.10",
-    "ofetch": "^1.4.1",
+    "nuxt-site-config": "^3.2.11",
+    "ofetch": "^1.5.0",
     "pathe": "^2.0.3",
     "pkg-types": "^2.3.0",
     "radix3": "^1.1.2",
@@ -87,11 +87,11 @@
   "devDependencies": {
     "@arethetypeswrong/cli": "^0.18.2",
     "@nuxt/content": "^3.7.1",
-    "@nuxt/eslint-config": "^1.9.0",
+    "@nuxt/eslint-config": "^1.10.0",
     "@nuxt/module-builder": "^1.0.2",
-    "@nuxt/test-utils": "^3.19.2",
-    "@nuxt/ui": "^4.0.1",
-    "@nuxtjs/i18n": "^10.1.1",
+    "@nuxt/test-utils": "^3.20.1",
+    "@nuxt/ui": "^4.1.0",
+    "@nuxtjs/i18n": "^10.1.2",
     "@nuxtjs/robots": "^5.5.6",
     "@nuxtjs/sitemap": "workspace:*",
     "better-sqlite3": "^12.4.1",
@@ -99,12 +99,12 @@
     "eslint": "^9.38.0",
     "eslint-plugin-n": "^17.23.1",
     "execa": "^9.6.0",
-    "happy-dom": "^20.0.5",
+    "happy-dom": "^20.0.10",
     "nuxt": "^4.1.3",
     "nuxt-i18n-micro": "^1.102.0",
     "typescript": "^5.9.3",
     "vitest": "^3.2.4",
-    "vue-tsc": "^3.0.9"
+    "vue-tsc": "^3.1.2"
   },
   "pnpm": {
     "onlyBuiltDependencies": [
